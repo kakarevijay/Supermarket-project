@@ -1,1 +1,2 @@
 # Supermarket-project
+• Analyzed sales and customer data across branches to identify performance gaps and understand the reasons behind weaker sales performance. • Identified Branch B as the lowest-performing branch and performed root-cause analysis across customer ratings, customer volume, product-line performance, and product availability. • Evaluated business factors affecting sales and developed actionable recommendations focused on customer experience, targeted promotions ,high-demand product stocking, and customer feedback. 
